@@ -36,6 +36,10 @@ If you write MASM32 or ML64 code and need the "raw" instruction sequence behind 
 - No dependencies beyond the Windows API; a single `main.cpp`.
 
 ---
+## Screenshots
+
+<img width="518" height="521" alt="image" src="https://github.com/user-attachments/assets/9c4ce078-8f56-4414-bdb7-14936bc51a86" />
+
 
 ## Examples
 
